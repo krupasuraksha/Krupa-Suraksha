@@ -1,4 +1,4 @@
-# Krupa-Suraksha
+# KrupaSuraksha
 My Developer Portfolio
 # 👋 Hi, I'm an Aspiring Frontend Developer!
 
